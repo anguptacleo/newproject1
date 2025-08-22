@@ -1,0 +1,46 @@
+.about-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.about-container h1 {
+  font-size: 2.8rem;
+  color: #222;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.about-container h2 {
+  font-size: 2rem;
+  color: #ffcc00;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.about-container p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.about-container ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.about-container ul li {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.about-container a {
+  color: #ffcc00;
+  text-decoration: none;
+}
+
+.about-container a:hover {
+  text-decoration: underline;
+}

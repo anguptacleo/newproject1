@@ -1,0 +1,37 @@
+<router-outlet></router-outlet>
+
+<!-- Show only when not on login page -->
+<ng-container *ngIf="!isLoginPage">
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Welcome to <span>My E-Com</span></h1>
+      <p>Discover the latest products at unbeatable prices</p>
+      <button class="shop-btn" routerLink="/product-view" >🛒 Shop Now</button>
+    </div>
+  </section>
+
+  <!-- Main content -->
+  <main class="main-container">
+   
+  </main>
+
+  <!-- Footer (unchanged) -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <h3>My E-Com</h3>
+        <p>Your one-stop destination for shopping everything you love.</p>
+      </div>
+      <div class="footer-links">
+         <a routerLink="/privacy-policy">Privacy Policy</a>
+        <a routerLink="/terms">Terms</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 My E-Com. All rights reserved.</p>
+  </footer>
+
+</ng-container>
